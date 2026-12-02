@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-11-30T17:21:10.810952+00:00",
-  "brevo_events_queried": 7,
+  "as_of_utc": "2026-12-02T00:14:45.155340+00:00",
+  "brevo_events_queried": 6,
   "by_cohort": {
     "Sultan Saud/additional_oct9": {
       "confirmed_delivered": 0,
@@ -52,8 +52,8 @@
       "conflicting_delivery_and_hard_bounce": 0,
       "deferred": 0,
       "hard_bounced": 0,
-      "ids_with_provider_events": 2,
-      "ids_without_provider_events": 59,
+      "ids_with_provider_events": 1,
+      "ids_without_provider_events": 60,
       "invalid": 0,
       "soft_bounced": 0,
       "unique_provider_ids": 61
@@ -88,8 +88,8 @@
     }
   },
   "event_window_utc": [
-    "2026-11-01",
-    "2026-11-30"
+    "2026-11-03",
+    "2026-12-02"
   ],
-  "today_riyadh": "2026-11-30"
+  "today_riyadh": "2026-12-02"
 }
