@@ -496,3 +496,8 @@ _Appended every morning 08:00 Saudi time by `money_first.py`. One action only �
 - kind: DEFAULT_GIG | source: scan_error:<urlopen error timed out>
 - ACTION: POST a Khamsat gig RIGHT NOW: 'I'll tailor your CV + write a cover letter in 24h — 50 SAR.' You have a ready CV example, can fulfill instantly. This is the fastest same-day path with what you have.
 - note: Slower pipeline running in background: AutoApply sent role drafts; those convert at interview->hire, not same-day.
+
+## 2026-12-16 08:00 — MONEY-FIRST
+- kind: LIVE_GIG | source: https://khamsat.com / mostaql.com (live scan)
+- ACTION: OPEN خمسات/مستقل now and bid on a fresh CV-or-Excel gig you can deliver in <3h. You have a CV example ready — fulfill same-day, get paid on platform. Scan hit: https://khamsat.com / mostaql.com (live scan).
+- note: Slower pipeline running in background: AutoApply sent role drafts; those convert at interview->hire, not same-day.
