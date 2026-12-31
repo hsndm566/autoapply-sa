@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-30T13:05:37.326347+00:00",
+  "as_of_utc": "2026-12-31T13:25:36.614517+00:00",
   "brevo_events_queried": 1,
   "by_cohort": {
     "Sultan Saud/additional_oct9": {
@@ -88,8 +88,8 @@
     }
   },
   "event_window_utc": [
-    "2026-12-01",
-    "2026-12-30"
+    "2026-12-02",
+    "2026-12-31"
   ],
-  "today_riyadh": "2026-12-30"
+  "today_riyadh": "2026-12-31"
 }
